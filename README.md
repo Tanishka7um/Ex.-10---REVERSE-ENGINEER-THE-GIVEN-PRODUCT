@@ -37,8 +37,8 @@
 <img width="787" height="630" alt="image" src="https://github.com/user-attachments/assets/18aad8df-c285-4a2a-9756-3e600ed1d491" />
 
 
-### Name:
-### Register Number:
+### Name: TANISHKA U.M
+### Register Number:26018790
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
